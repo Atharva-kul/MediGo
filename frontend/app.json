@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "MediGo",
+    "slug": "medigo",
+    "version": "1.0.0",
+    "scheme": "medigo",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.medigo.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Allow MediGo to use the camera for Left, Center, and Right face liveness verification.",
+        "NSFaceIDUsageDescription": "Allow MediGo to verify your identity using biometrics."
+      }
+    },
+    "android": {
+      "package": "com.medigo.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-secure-store",
+      [
+        "@sbaiahmed1/react-native-biometrics",
+        {
+          "faceIDPermission": "Allow MediGo to use biometric authentication for secure access."
+        }
+      ]
+    ]
+  }
+}

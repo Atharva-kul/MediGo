@@ -1,0 +1,82 @@
+import { PersistedStoreData } from '../types';
+
+export const DEFAULT_SEED: PersistedStoreData = {
+  dataset_name: 'MediGo Shared Phone — Default Simulation',
+  notice:
+    'Fictional household data for notification response tracking only. Contains no medication names, no dosage data, and no medical advice.',
+  profiles: [
+    {
+      profile_id: 'prof_maya',
+      name: 'Maya Patel',
+      short_name: 'MAYA',
+      member_code: 'M-01',
+      avatar_glyph: 'M',
+      accent: '#0D0D0D',
+    },
+    {
+      profile_id: 'prof_arjun',
+      name: 'Arjun Patel',
+      short_name: 'ARJUN',
+      member_code: 'M-02',
+      avatar_glyph: 'A',
+      accent: '#525252',
+    },
+  ],
+  occurrences: [
+    {
+      occurrence_id: 'occ_morning_maya_20261230',
+      owner_profile_id: 'prof_maya',
+      label: 'Morning',
+      scheduled_time: '08:00',
+      date: '2026-12-30',
+      slot: 'AM-01',
+      channel: 'SHARED-PHONE',
+    },
+    {
+      occurrence_id: 'occ_morning_arjun_20261230',
+      owner_profile_id: 'prof_arjun',
+      label: 'Morning',
+      scheduled_time: '08:00',
+      date: '2026-12-30',
+      slot: 'AM-01',
+      channel: 'SHARED-PHONE',
+    },
+    {
+      occurrence_id: 'occ_afternoon_maya_20261230',
+      owner_profile_id: 'prof_maya',
+      label: 'Afternoon',
+      scheduled_time: '13:00',
+      date: '2026-12-30',
+      slot: 'PM-01',
+      channel: 'SHARED-PHONE',
+    },
+    {
+      occurrence_id: 'occ_afternoon_arjun_20261230',
+      owner_profile_id: 'prof_arjun',
+      label: 'Afternoon',
+      scheduled_time: '13:00',
+      date: '2026-12-30',
+      slot: 'PM-01',
+      channel: 'SHARED-PHONE',
+    },
+    {
+      occurrence_id: 'occ_evening_maya_20261230',
+      owner_profile_id: 'prof_maya',
+      label: 'Evening',
+      scheduled_time: '20:00',
+      date: '2026-12-30',
+      slot: 'PM-02',
+      channel: 'SHARED-PHONE',
+    },
+    {
+      occurrence_id: 'occ_evening_arjun_20261230',
+      owner_profile_id: 'prof_arjun',
+      label: 'Evening',
+      scheduled_time: '20:00',
+      date: '2026-12-30',
+      slot: 'PM-02',
+      channel: 'SHARED-PHONE',
+    },
+  ],
+  raw_sequence: [],
+};
