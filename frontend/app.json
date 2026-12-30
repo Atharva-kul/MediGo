@@ -36,13 +36,13 @@
     },
     "plugins": [
       "expo-font",
-      "expo-secure-store",
-      [
-        "@sbaiahmed1/react-native-biometrics",
-        {
-          "faceIDPermission": "Allow MediGo to use biometric authentication for secure access."
-        }
-      ]
-    ]
+      "expo-secure-store"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "6ab01cec-9604-47cb-ab8b-d7b1f64c6a59"
+      }
+    },
+    "owner": "atharvacool"
   }
 }
